@@ -17,6 +17,8 @@ from passlib.context import CryptContext
 
 from jose import JWTError, jwt
 
+import utils.transport
+import utils.session
 # --- Inicializar la aplicación FastAPI ---
 app = FastAPI(
     title="API del Modelo Predictivo de Riesgo en Salud Mental Universitaria",
@@ -30,7 +32,7 @@ app = FastAPI(
 origins = [
     "http://localhost",
     "http://localhost:5173", # Asegúrate de que esta sea la URL de tu frontend
-    "https://riesgo-frontend.onrender.com",  # Frontend en producción
+    "https://riesgo-suicidio.netlify.app",  # Frontend en producción
     # Agrega más orígenes si tu frontend se aloja en otro lugar
 ]
 
